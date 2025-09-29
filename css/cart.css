@@ -1,0 +1,151 @@
+ * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+}
+
+body {
+    
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  
+    color: #333;
+}
+
+
+.navbar-brand{
+    font-size: 35px;
+
+}
+.icon{
+margin: 5px;
+border: 25px;
+gap: 80px;
+cursor: pointer;
+
+}
+.container-fluid{
+    background:linear-gradient(123deg , #667eea 0%, #764ba2 100%);
+   display: flex;
+   justify-content: space-between;
+
+}
+.collapse{
+
+    justify-content: space-around;
+}
+.navbar-nav
+{
+    display: flex;
+    gap: 80px;
+  border-radius: 20pt;
+   font-size: 25px;
+}
+.carousel{
+    width:auto;
+    padding-top: 100px;
+}
+.carousel-item{
+    width:100%px;
+    margin: 0px;
+    gap: 850px;
+  justify-content: center;  
+    padding: 20px;
+   
+}
+.carousel-item img{
+    border-radius:  20px 20px;
+}
+ .carousel-item .carousel-caption {
+
+ color: rgb(246, 246, 246);
+ font-size: 19px;
+}
+.connection{
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+    background-color: black;
+}
+.subscribe{
+    color: white;
+
+}
+.con-links
+{
+color: #faf9f9;
+}
+.connection a{
+    display: flex;
+    color: rgb(254, 253, 253);
+    list-style: none;
+    text-decoration: none;
+}
+.social-links{
+    font-size: 29px;
+}
+.container-3 {
+    margin: 20px auto;
+    padding: 15px;
+    max-width: 700px;
+    border-radius: 12px;
+    background: #f9f9f9;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+}
+
+.group-like {
+    min-height: 120px;
+    width: 100%;
+    border: 2px dashed #ddd;
+    border-radius: 10px;
+    background: #fff;
+    transition: 0.3s ease-in-out;
+}
+.group-like:hover {
+    border-color: #999;
+    background: #fafafa;
+}
+
+.clear {
+    margin-top: 20px;
+}
+
+.clear button,
+.cnfrm {
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 8px;
+    border: none;
+    transition: all 0.3s ease-in-out;
+    cursor: pointer;
+}
+
+.cnfrm {
+    background: #4CAF50;
+    color: #fff;
+}
+.cnfrm:hover {
+    background: #45a049;
+    transform: translateY(-2px);
+}
+
+.clrbtn {
+    background: #f44336;
+    color: #fff;
+}
+.clrbtn:hover {
+    background: #d32f2f;
+    transform: translateY(-2px);
+}
+
+.clear i, 
+.cnfrm i {
+    margin-left: 8px;
+    font-size: 14px;
+    transition: transform 0.2s ease-in-out;
+}
+.clear button:hover i,
+.cnfrm:hover i {
+    transform: translateX(4px);
+}
+

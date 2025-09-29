@@ -1,0 +1,112 @@
+ * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+}
+
+body {
+    
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  
+    color: #333;
+}
+.navbar{
+    position: fixed !important;
+    z-index: 1000;
+    top: 0px;
+    width: 100%;
+    
+    
+}
+
+.navbar-brand{
+    font-size: 35px;
+
+}
+.container-fluid{
+    background:linear-gradient(123deg , #667eea 0%, #764ba2 100%);
+   display: flex;
+   justify-content: space-between;
+
+}
+.collapse{
+
+    justify-content: space-around;
+}
+.navbar-nav
+{
+    display: flex;
+    gap: 80px;
+  border-radius: 20pt;
+   font-size: 25px;
+}
+
+.buttons-container button{
+             background: linear-gradient(45deg, #667eea, #764ba2);
+            color: white;
+            border: none;
+            padding: 0.8rem 1.5rem;
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            width: 100%;}
+            .buttons-container:hover{
+                 transform: translateY(-2px);
+                  
+            }
+            .up-section .image{
+             width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 15px;
+            margin-bottom: 5rem;
+            }
+            .caption .myHeading{
+            text-align: center;
+             font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+            
+            }
+            .caption .price{
+              text-align: center;
+             font-size: 1.5rem;
+            font-weight: bold;
+            color: #667eea;
+            margin-bottom: 1rem;
+            } 
+            .product-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            padding: 1.2rem;
+            text-align: center;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+            border: 12px ;
+            cursor:pointer;
+        }
+          .product-card:hover {
+            transform: translateY(-10px);
+           
+        }
+        .connection{
+     background-color: #020202;
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+    color: #ebe7e79b;
+}
+.con-links
+{
+color: #ebe7e79b;
+}
+.connection a{
+    display: flex;
+    color:#ebe7e79b;
+    list-style: none;
+    text-decoration: none;
+}
+.social-links{
+    font-size: 29px;
+}

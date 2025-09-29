@@ -1,0 +1,140 @@
+ * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+}
+
+
+.navbar-brand{
+    font-size: 35px;
+
+}
+.icon{
+margin: 5px;
+border: 25px;
+gap: 80px;
+cursor: pointer;
+
+}
+.container-fluid{
+    background:linear-gradient(123deg , #667eea 0%, #764ba2 100%);
+   display: flex;
+   justify-content: space-between;
+
+}
+.collapse{
+
+    justify-content: space-around;
+}
+.navbar-nav
+{
+    display: flex;
+    gap: 80px;
+  border-radius: 20pt;
+   font-size: 25px;
+}
+.carousel{
+    width:auto;
+    padding-top: 100px;
+}
+.carousel-item{
+    width:100%px;
+    margin: 0px;
+    gap: 850px;
+  justify-content: center;  
+    padding: 20px;
+   
+}
+.carousel-item img{
+    border-radius:  20px 20px;
+}
+ .carousel-item .carousel-caption {
+
+ color: rgb(246, 246, 246);
+ font-size: 19px;
+}
+.connection{
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+    background-color: #020202;
+}
+.subscribe{
+    color: white;
+}
+.con-links
+{
+color: #fffbfb;
+}
+.connection a{
+    display: flex;
+    color: rgb(255, 254, 254);
+    list-style: none;
+    text-decoration: none;
+}
+.social-links{
+    font-size: 29px;
+}
+
+.container {
+    
+   display: flex;
+    width: 100%;
+    justify-content: center;   
+    margin: auto;
+     background:linear-gradient(123deg , #667eea 0%, #764ba2 100%);
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+   
+    min-height: 600px;
+}
+
+.section {
+    
+    padding: 60px 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.form-header {
+    margin-bottom: 40px;
+}
+
+
+.form-header p {
+    
+    font-size: 18px;
+}
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+.form-group input {
+   width: 100%;
+    padding: 15px;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    background: #f8f9fa;
+}
+
+.create-btn {
+    width: 100%;
+    padding: 15px;
+    background: #e74c3c;
+    color: white;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-bottom: 20px;
+}
+
+.login-link {
+    text-align: center;
+    color: #666;
+    font-size: 14px;
+}
